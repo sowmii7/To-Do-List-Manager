@@ -39,8 +39,8 @@ class EditList():
 
                 print("Made Change successfully.")
                 break
-            if not found:
-                print("No list found for that date.")
+        if not found:
+            print("No list found for that date.")
 
 
 

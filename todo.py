@@ -10,7 +10,7 @@ print ("Welcome to the Task List Manager!")
 
 while should_continue:
 
-    user_choice = input("What would you like to do? add list/ remove list/ edit list/ view list :")
+    user_choice = input("What would you like to do? add list/ remove list/ edit list/ view list/ exit :")
 
     user_choice = user_choice.lower().replace(" ", "")
 
