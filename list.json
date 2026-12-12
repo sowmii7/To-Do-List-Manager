@@ -1,0 +1,20 @@
+[
+    {
+        "title": "Sunday",
+        "date": "2026-12-12",
+        "task": [
+            "I want to do homework",
+            "I want to go for dinner",
+            "I should prepare for the CAT Exam"
+        ]
+    },
+    {
+        "title": "Friday",
+        "date": "2026-12-12",
+        "task": [
+            "1. I want to do homework",
+            "2. I want to go for dinner",
+            "3. I should prepare for the CAT Exam"
+        ]
+    }
+]
