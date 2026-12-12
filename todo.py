@@ -7,6 +7,7 @@ should_continue = True
 
 print ("Welcome to the Task List Manager!")
 
+add_file = AddFile()
 
 while should_continue:
 
@@ -14,7 +15,7 @@ while should_continue:
 
     user_choice = user_choice.lower().replace(" ", "")
 
-    add_file = AddFile()
+
 
     if user_choice == "addlist":
         add_file.add_chosen()
