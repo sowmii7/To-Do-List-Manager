@@ -23,6 +23,6 @@ class RemoveList:
                 print("List removed successfully")
                 break
 
-            if not found:
-                print("No list found for that date.")
+        if not found:
+            print("No list found for that date.")
 
